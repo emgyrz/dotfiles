@@ -12,6 +12,7 @@ LINKS=(
   .config/picom
   .config/rofi
   .config/redshift
+  .config/kitty
 )
 
 link() {

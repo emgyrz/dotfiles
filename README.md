@@ -10,13 +10,14 @@
 | i3 | `.config/i3` | gaps, rofi launcher, us/ru layout on Caps Lock |
 | i3status-rust | `.config/i3status-rust` | gruvbox-dark bar: CPU, memory, sound, temperature, power menu |
 | picom | `.config/picom` | GLX backend, rounded corners, shadows, fading |
+| kitty | `.config/kitty` | gruvbox-dark-hard theme, Inconsolata LGC Nerd Font |
 
 ## Dependencies
 
 Core:
 
 - `neovim`, `git`
-- `i3`, `i3status-rust`, `picom`, `rofi`, `feh`
+- `i3`, `i3status-rust`, `picom`, `rofi`, `feh`, `kitty`
 
 Started or bound from the i3 config:
 
@@ -30,6 +31,7 @@ Fonts:
 - FiraCode Nerd Font
 - Font Awesome 6
 - Ubuntu
+- Inconsolata LGC Nerd Font
 
 ## Install
 
