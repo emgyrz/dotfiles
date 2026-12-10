@@ -18,7 +18,7 @@ exec_always --no-startup-id xinput set-prop "ELAN0676:00 04F3:3195 Touchpad" "li
 
 exec_always --no-startup-id setxkbmap -layout us,ru -option grp:caps_toggle
 
-exec_always --no-startup-id feh --bg-center ~/Pictures/bg/wall-origin2.jpg
+exec_always --no-startup-id feh --bg-center ~/dotfiles/assets/wall-1920x1200.jpg
 
 exec --no-startup-id xfce4-power-manager
 
