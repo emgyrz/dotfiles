@@ -11,6 +11,7 @@ LINKS=(
   .config/i3status-rust
   .config/picom
   .config/rofi
+  .config/redshift
 )
 
 link() {
