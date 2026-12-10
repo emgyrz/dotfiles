@@ -1,0 +1,4 @@
+# Терминал,xfce4-terminal,utilities-terminal
+# Browser,firefox,firefox
+Thunar,thunar,system-file-manager
+^sep()

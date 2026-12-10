@@ -1,0 +1,40 @@
+stay_alive           = 0
+tint2_look           = 0
+position_mode        = pointer
+terminal_exec        = kitty
+terminal_args        =
+menu_width           = 350
+menu_padding_top     = 10
+menu_margin_y        = 37
+menu_margin_x        = 7
+menu_padding_right   = 0
+menu_padding_bottom  = 5
+menu_padding_left    = 0
+menu_radius          = 8
+menu_border          = 1
+menu_halign          = left
+menu_valign          = top
+sub_hover_action     = 1
+item_margin_y        = 0
+item_height          = 38
+item_padding_x       = 10
+item_radius          = 0
+item_border          = 0
+sep_height           = 10
+font                 = Ubuntu 18px
+icon_size            = 32
+
+
+# --- Цвета Gruvbox Dark для jgmenu ---
+color_menu_bg           = #282828 100
+color_menu_border       = #3c3836 100
+color_border_shadow     = #1d2021 0
+
+color_norm_bg           = #282828 0
+color_norm_fg           = #ebdbb2 100
+color_sel_bg            = #3c3836 100
+color_sel_fg            = #fabd2f 100
+
+color_sep_line          = #504945 100
+color_scroll_ind        = #a89984 100
+

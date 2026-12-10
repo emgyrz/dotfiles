@@ -13,6 +13,7 @@ LINKS=(
   .config/rofi
   .config/redshift
   .config/kitty
+  .config/jgmenu
 )
 
 link() {

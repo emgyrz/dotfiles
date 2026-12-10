@@ -20,3 +20,6 @@
 *.bak
 *.bak.*
 *.bak-*
+
+# jgmenu auto-backups (created by jgmenu init)
+.config/jgmenu/backup/

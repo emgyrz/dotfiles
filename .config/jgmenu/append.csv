@@ -1,0 +1,4 @@
+^sep()
+Ждущий режим,      loginctl suspend,  system-log-out
+Перезагрузка,       loginctl reboot,   system-reboot
+Выключить,     loginctl poweroff, system-shutdown
