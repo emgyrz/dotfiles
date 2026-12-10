@@ -7,6 +7,9 @@ DOTFILES="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 # Paths relative to the repo root (and to $HOME)
 LINKS=(
   .config/nvim
+  .config/i3
+  .config/i3status-rust
+  .config/picom
 )
 
 link() {

@@ -15,3 +15,8 @@
 
 # Scratch
 /tmp/
+
+# Backups
+*.bak
+*.bak.*
+*.bak-*
