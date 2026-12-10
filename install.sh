@@ -10,6 +10,7 @@ LINKS=(
   .config/i3
   .config/i3status-rust
   .config/picom
+  .config/rofi
 )
 
 link() {

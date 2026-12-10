@@ -29,6 +29,7 @@ Fonts:
 
 - FiraCode Nerd Font
 - Font Awesome 6
+- Ubuntu
 
 ## Install
 

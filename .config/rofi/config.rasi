@@ -1,0 +1,6 @@
+configuration {
+ modi: "window,drun,run";
+ show-icons: true;
+ kb-accept-entry: "!Alt+Alt_L,Return";
+}
+@theme "rounded-orange-dark"
