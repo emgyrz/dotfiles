@@ -14,6 +14,7 @@ LINKS=(
   .config/redshift
   .config/kitty
   .config/jgmenu
+  .config/tmux
 )
 
 link() {

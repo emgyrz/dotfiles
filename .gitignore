@@ -23,3 +23,6 @@
 
 # jgmenu auto-backups (created by jgmenu init)
 .config/jgmenu/backup/
+
+# tmux plugins (installed by tpm)
+.config/tmux/plugins/

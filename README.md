@@ -11,13 +11,14 @@
 | i3status-rust | `.config/i3status-rust` | gruvbox-dark bar: CPU, memory, sound, temperature, power menu |
 | picom | `.config/picom` | GLX backend, rounded corners, shadows, fading |
 | kitty | `.config/kitty` | gruvbox-dark-hard theme, Inconsolata LGC Nerd Font |
+| tmux | `.config/tmux` | `C-a` prefix, mouse, gruvbox, tpm plugins (resurrect + continuum auto-restore, which-key, vim-tmux-navigator) |
 
 ## Dependencies
 
 Core:
 
 - `neovim`, `git`
-- `i3`, `i3status-rust`, `picom`, `rofi`, `feh`, `kitty`
+- `i3`, `i3status-rust`, `picom`, `rofi`, `feh`, `kitty`, `tmux`
 
 Started or bound from the i3 config:
 
@@ -43,6 +44,10 @@ cd ~/dotfiles && ./install.sh
 `install.sh` symlinks each config into `$HOME`. If something already exists
 at the target path, it is renamed to `<name>.bak.<timestamp>` first. Running
 the script again is safe: links that are already correct are left alone.
+
+tmux plugins are managed by [tpm](https://github.com/tmux-plugins/tpm) and are
+not stored in the repo. On first start tmux clones tpm and installs the
+plugins by itself; the theme shows up after restarting tmux.
 
 ## Adding a new config
 
