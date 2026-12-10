@@ -1,0 +1,17 @@
+# Editor / OS junk
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Neovim runtime state (lives in ~/.local/share, but just in case)
+.config/nvim/.luarc.json
+.config/nvim/spell/*.spl
+.netrwhist
+
+# Secrets
+.env
+*.local
+
+# Scratch
+/tmp/
