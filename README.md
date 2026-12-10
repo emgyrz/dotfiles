@@ -1,0 +1,57 @@
+# dotfiles
+
+![screenshot](assets/screenshot00.png)
+
+## What's inside
+
+| Config | Path | Notes |
+| --- | --- | --- |
+| Neovim | `.config/nvim` | lazy.nvim, LSP + Mason, blink.cmp, treesitter, DAP, Rust tooling |
+| i3 | `.config/i3` | gaps, rofi launcher, us/ru layout on Caps Lock |
+| i3status-rust | `.config/i3status-rust` | gruvbox-dark bar: CPU, memory, sound, temperature, power menu |
+| picom | `.config/picom` | GLX backend, rounded corners, shadows, fading |
+
+## Dependencies
+
+Core:
+
+- `neovim`, `git`
+- `i3`, `i3status-rust`, `picom`, `rofi`, `feh`
+
+Started or bound from the i3 config:
+
+- `pipewire`, `pactl` (volume keys), `pavucontrol` (bar sound block)
+- `xfce4-power-manager`, `xfce-polkit`, `xfce4-screenshooter`
+- `connman-gtk`, `redshift-gtk`, `libinput-gestures`, `jgmenu`
+- `xinput`, `setxkbmap`
+
+Fonts:
+
+- FiraCode Nerd Font
+- Font Awesome 6
+
+## Install
+
+```bash
+git clone https://github.com/emgyrz/dotfiles.git ~/dotfiles
+cd ~/dotfiles && ./install.sh
+```
+
+`install.sh` symlinks each config into `$HOME`. If something already exists
+at the target path, it is renamed to `<name>.bak.<timestamp>` first. Running
+the script again is safe: links that are already correct are left alone.
+
+## Adding a new config
+
+1. Move it into the repo, keeping the path relative to `$HOME`:
+   ```bash
+   mv ~/.config/foo ~/dotfiles/.config/foo
+   ```
+2. Add the path to the `LINKS` array in `install.sh`:
+   ```bash
+   LINKS=(
+     ...
+     .config/foo
+   )
+   ```
+3. Run `./install.sh` to create the symlink.
