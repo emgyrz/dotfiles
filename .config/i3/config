@@ -28,6 +28,8 @@ exec --no-startup-id connman-gtk
 
 exec --no-startup-id redshift-gtk
 
+exec --no-startup-id xfce4-clipman
+
 exec --no-startup-id "pkill libinput-gestures ; libinput-gestures"
 
 bindsym Print exec --no-startup-id xfce4-screenshooter
