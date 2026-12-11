@@ -6,6 +6,7 @@
 
 | Config | Path | Notes |
 | --- | --- | --- |
+| bash | `.profile`, `.bash_profile`, `.bashrc` | `TERMINAL=kitty`, PATH, aliases, starship prompt |
 | Neovim | `.config/nvim` | lazy.nvim, LSP + Mason, blink.cmp, treesitter, DAP, Rust tooling |
 | i3 | `.config/i3` | gaps, rofi launcher, us/ru layout on Caps Lock |
 | i3status-rust | `.config/i3status-rust` | gruvbox-dark bar: CPU, memory, sound, temperature, power menu |
