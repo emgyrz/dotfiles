@@ -60,6 +60,9 @@ return {
         },
       },
       sources = {
+        -- include dotfiles/dot-dirs (e.g. ~/dotfiles/.config); .git itself stays excluded
+        files = { hidden = true },
+        grep = { hidden = true },
         -- these open with focus on the list (telescope's initial_mode = 'normal')
         buffers = {
           focus = 'list',
