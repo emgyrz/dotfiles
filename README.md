@@ -7,11 +7,13 @@
 | Config | Path | Notes |
 | --- | --- | --- |
 | bash | `.profile`, `.bash_profile`, `.bashrc` | `TERMINAL=kitty`, PATH, aliases, starship prompt |
+| X resources | `.Xresources` | DPI 108, cursor theme and size, medium hinting, grayscale antialiasing |
 | Neovim | `.config/nvim` | lazy.nvim, LSP + Mason, blink.cmp, treesitter, DAP, Rust tooling |
 | i3 | `.config/i3` | gaps, rofi launcher, us/ru layout on Caps Lock |
 | i3status-rust | `.config/i3status-rust` | gruvbox-dark bar: CPU, memory, sound, temperature, power menu |
 | picom | `.config/picom` | GLX backend, rounded corners, shadows, fading |
-| kitty | `.config/kitty` | gruvbox-dark-hard theme, Inconsolata LGC Nerd Font |
+| kitty | `.config/kitty` | gruvbox-dark-hard theme, FiraCode Nerd Font |
+| fontconfig | `.config/fontconfig` | Ubuntu as sans-serif, FiraCode as monospace, Yagpo Tibetan Uni for Tibetan, medium hinting (full in kitty) |
 | tmux | `.config/tmux` | `C-a` prefix, mouse, gruvbox, tpm plugins (resurrect + continuum auto-restore, which-key, vim-tmux-navigator) |
 
 ## Dependencies

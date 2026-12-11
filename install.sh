@@ -9,6 +9,7 @@ LINKS=(
   .profile
   .bash_profile
   .bashrc
+  .Xresources
   .config/nvim
   .config/i3
   .config/i3status-rust
@@ -18,6 +19,7 @@ LINKS=(
   .config/kitty
   .config/jgmenu
   .config/tmux
+  .config/fontconfig
 )
 
 link() {
