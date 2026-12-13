@@ -28,6 +28,6 @@ return {
 
     -- vim.lsp.config only describes a server; enable makes nvim start it for matching filetypes.
     -- The servers are installed with :Mason (mason.nvim puts its bin/ into PATH).
-    vim.lsp.enable({ 'cssls', 'emmet_ls', 'ts_ls', 'eslint', 'lua_ls', 'clangd' })
+    vim.lsp.enable({ 'cssls', 'emmet_ls', 'ts_ls', 'eslint', 'lua_ls', 'clangd', 'astro' })
   end,
 }

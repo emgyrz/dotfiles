@@ -11,6 +11,7 @@ return {
       'eslint-lsp',
       'css-lsp',
       'emmet-ls',
+      'astro-language-server',
       -- debug adapters: dap.lua (JS/TS) and rustaceanvim (Rust)
       'js-debug-adapter',
       'codelldb',

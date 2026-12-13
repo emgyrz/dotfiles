@@ -42,7 +42,18 @@ return {
     input = { enabled = true }, -- nicer vim.ui.input (e.g. LSP rename)
     notifier = { enabled = true }, -- vim.notify as toasts; history: <leader>fn
     words = { enabled = true }, -- highlight LSP references of the word under cursor; ]] / [[ are aerial's, so no jumps
-    scroll = { enabled = true }, -- smooth scrolling (<C-d>/<C-u>, gg/G, search jumps)
+    scroll = { -- smooth scrolling (<C-d>/<C-u>, gg/G, search jumps)
+      enabled = true,
+      -- the default filter, plus: no animation in a CodeDiff tab. Checked by tab, not buffer:
+      -- the diff's right pane is the real file buffer, which should still animate outside the diff.
+      -- package.loaded keeps the filter from loading codediff (lazy, loads on :CodeDiff).
+      filter = function(buf)
+        return vim.g.snacks_scroll ~= false
+          and vim.b[buf].snacks_scroll ~= false
+          and vim.bo[buf].buftype ~= 'terminal'
+          and not (package.loaded['codediff'] and require('codediff').get_session())
+      end,
+    },
     statuscolumn = { enabled = true }, -- marks/diagnostics left of the numbers, folds and git signs right
 
     picker = {
