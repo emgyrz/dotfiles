@@ -106,7 +106,7 @@ return {
     { '<leader>fp', '<Cmd>AutoSession search<CR>', desc = 'Picker: sessions' },
     { '<leader>hl', picker('git_diff'), desc = 'Picker: git diff hunks' },
     -- terminal: <C-/> opens/hides it (terminals send <C-/> as <C-_>, so map both). The keys to
-    -- hide it from inside are set on this terminal only: Claude uses <C-_> for undo
+    -- hide it from inside are set on this terminal only
     { '<C-/>', function() terminal() end, desc = 'Terminal: toggle' },
     { '<C-_>', function() terminal() end, desc = 'which_key_ignore' },
   },
