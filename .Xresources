@@ -3,5 +3,6 @@ Xcursor.theme: phinger-cursors-light
 Xft.dpi: 108
 Xft.antialias: 1
 Xft.hinting: 1
-Xft.hintstyle: hintmedium
-Xft.rgba: none
+Xft.hintstyle: hintslight
+Xft.rgba: rgb
+Xft.lcdfilter: lcddefault

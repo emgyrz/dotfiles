@@ -20,6 +20,7 @@ LINKS=(
   .config/jgmenu
   .config/tmux
   .config/fontconfig
+  .config/gtk-3.0/settings.ini
 )
 
 link() {
